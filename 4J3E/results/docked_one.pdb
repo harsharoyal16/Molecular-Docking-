@@ -1,0 +1,43 @@
+REMARK   4 XXXX COMPLIES WITH FORMAT V. 2.0
+HETATM    1  O   UNL     1      10.471  26.053  37.174  1.00  0.00      clea O  
+HETATM    2  C   UNL     1      10.010  24.967  36.883  1.00  0.00      clea C  
+HETATM    3  N   UNL     1      10.498  23.851  37.460  1.00  0.00      clea N  
+HETATM    4  C   UNL     1       9.833  22.549  37.296  1.00  0.00      clea C  
+HETATM    5  C   UNL     1       9.812  21.842  38.623  1.00  0.00      clea C  
+HETATM    6  O   UNL     1       9.105  20.864  38.747  1.00  0.00      clea O  
+HETATM    7  N   UNL     1      10.536  22.240  39.670  1.00  0.00      clea N  
+HETATM    8  C   UNL     1      11.358  23.442  39.698  1.00  0.00      clea C  
+HETATM    9  C   UNL     1      11.725  23.883  38.275  1.00  0.00      clea C  
+HETATM   10  N   UNL     1       9.005  24.878  35.989  1.00  0.00      clea N  
+HETATM   11  C   UNL     1       8.496  25.917  35.242  1.00  0.00      clea C  
+HETATM   12  C   UNL     1       8.267  23.653  35.638  1.00  0.00      clea C  
+HETATM   13  C   UNL     1       7.253  24.139  34.585  1.00  0.00      clea C  
+HETATM   14  N   UNL     1       7.531  25.576  34.452  1.00  0.00      clea N  
+HETATM   15  HN  UNL     1       7.035  26.211  33.827  1.00  0.00      clea H  
+HETATM   16  H   UNL     1      10.514  21.689  40.469  1.00  0.00      clea H  
+HETATM   17  C   UNL     1       9.007  27.299  35.333  1.00  0.00      clea C  
+HETATM   18  C   UNL     1       8.292  28.268  36.049  1.00  0.00      clea C  
+HETATM   19  C   UNL     1       8.777  29.562  36.130  1.00  0.00      clea C  
+HETATM   20  C   UNL     1       9.969  29.897  35.505  1.00  0.00      clea C  
+HETATM   21  C   UNL     1      10.678  28.936  34.789  1.00  0.00      clea C  
+HETATM   22  C   UNL     1      10.204  27.647  34.702  1.00  0.00      clea C  
+HETATM   23  O   UNL     1       7.126  27.939  36.661  1.00  0.00      clea O  
+HETATM   24  C   UNL     1       7.089  28.044  38.086  1.00  0.00      clea C  
+HETATM   25  C   UNL     1       7.179  26.646  38.702  1.00  0.00      clea C  
+HETATM   26  C   UNL     1       5.779  28.707  38.514  1.00  0.00      clea C  
+HETATM   27  O   UNL     1      10.443  31.166  35.586  1.00  0.00      clea O  
+HETATM   28  C   UNL     1       9.989  31.958  36.686  1.00  0.00      clea C  
+HETATM   29  C   UNL     1       9.195  22.624  35.048  1.00  0.00      clea C  
+HETATM   30  C   UNL     1       8.818  21.294  35.009  1.00  0.00      clea C  
+HETATM   31  C   UNL     1       9.669  20.350  34.467  1.00  0.00      clea C  
+HETATM   32  C   UNL     1      10.899  20.734  33.964  1.00  0.00      clea C  
+HETATM   33 Cl   UNL     1      11.970  19.549  33.283  1.00  0.00      cleaCl  
+HETATM   34  C   UNL     1      11.277  22.066  34.005  1.00  0.00      clea C  
+HETATM   35  C   UNL     1      10.422  23.010  34.541  1.00  0.00      clea C  
+HETATM   36  C   UNL     1       7.483  23.438  33.270  1.00  0.00      clea C  
+HETATM   37  C   UNL     1       6.708  22.346  32.924  1.00  0.00      clea C  
+HETATM   38  C   UNL     1       6.915  21.706  31.717  1.00  0.00      clea C  
+HETATM   39  C   UNL     1       7.904  22.153  30.858  1.00  0.00      clea C  
+HETATM   40  C   UNL     1       8.682  23.242  31.207  1.00  0.00      clea C  
+HETATM   41 Cl   UNL     1       8.169  21.346  29.344  1.00  0.00      cleaCl  
+HETATM   42  C   UNL     1       8.471  23.885  32.412  1.00  0.00      clea C  

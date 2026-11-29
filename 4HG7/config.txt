@@ -1,0 +1,13 @@
+receptor = receptor\4HG7_receptor.pdbqt
+ligand = ligand\NUT.pdbqt
+
+center_x = -23.945
+center_y = 8.091
+center_z = -13.667
+
+size_x = 20
+size_y = 20
+size_z = 20
+
+exhaustiveness = 8
+num_modes = 10

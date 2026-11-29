@@ -1,0 +1,14 @@
+receptor = C:\mol_dock\Molecular\4EY7\receptor\4EY7_receptor.pdbqt
+ligand = C:\mol_dock\Molecular\4EY7\ligand\Donepezil.pdbqt
+
+center_x = 10.634
+center_y = -56.163
+center_z = -23.873
+
+size_x = 15
+size_y = 23
+size_z = 14
+
+exhaustiveness = 8
+num_modes = 9
+energy_range = 3
